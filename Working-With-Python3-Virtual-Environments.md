@@ -1,13 +1,13 @@
-When developing or testing `faradayio` it's best to use virtual environments. Even normal installations should decouple projects by using virtual environments even if one does not plan to develop the code. Python 3 presents a few steps to work around when ensuring you are actually installing and working with files inside of your virtual enviroment.
+When developing or testing `faradayio` it's best to use virtual environments. Even normal installations should decouple projects by using virtual environments. This is true even if one does not plan to develop code. Python 3 presents a few steps to ensure you are actually installing and working with files inside of your virtual environment.
 
-## Installing packages using pip and virtualenv
+## Installing Packages Using `pip` and `virtualenv`
 
-Refer to the original Python documentation [Installing packages using pip and virtualenv](https://packaging.python.org/guides/installing-using-pip-and-virtualenv/) for the official documentation on this subject. We will walk you through specific examples for `faradayio` below. This example assumes the following:
+Refer to the original Python documentation [Installing Packages Using `pip` and `virtualenv`](https://packaging.python.org/guides/installing-using-pip-and-virtualenv/) for the official instructions on this topic. We will walk you through specific examples using `faradayio` below. This example assumes the following:
 
 - You are using Python 3.5.2 or newer as `virtualenv` is included by default.
-- The virtual environment is to be created inside the git repository root folder
+- The virtual environment is to be created inside the `faradayio` git repository root folder
 
-### `faradayio` Virtualenv Example
+### `faradayio` Virtual Environment Example
 Create a virtual environment named `.venv` inside the git repository root:
 ```
 $ python3 -m virtualenv .venv
@@ -16,12 +16,12 @@ New python executable in /home/bryce/Documents/git/faradayio/.venv/bin/python3
 Also creating executable in /home/bryce/Documents/git/faradayio/.venv/bin/python
 Installing setuptools, pip, wheel...done.
 ```
-Now that a virtualenv folder is installed we should activate the virtual environment.
+Now that a `virtualenv` has been created in our `.venv` folder we should activate the virtual environment.
 ```
 $ source .venv/bin/activate
 (.venv)$
 ```
-The virtual environment contains no extra modules needed to run `faradayio` or perform any testing. Next, we want to install the dependencies from the `requirements.txt` file. However, we want to specify that we're using the virtual environment `pip3`:
+The virtual environment contains no extra modules needed to run `faradayio` or perform any testing. Therefore, we want to install the dependencies from the `requirements.txt` file. However, we want to specify that we're using the virtual environment `pip3`:
 ```
 (.venv)$ .venv/bin/pip3 install -r requirements.txt
 Collecting attrs==17.4.0 (from -r requirements.txt (line 1))
@@ -54,7 +54,7 @@ Installing collected packages: attrs, pyflakes, pycodestyle, mccabe, flake8, plu
 Successfully installed attrs-17.4.0 flake8-3.5.0 mccabe-0.6.1 pluggy-0.6.0 py-1.5.2 pycodestyle-2.3.1 pyflakes-1.6.0 pyserial-3.4 pytest-3.3.2 python-pytun-2.2.1 scapy-python3-0.23 six-1.11.0 sliplib-0.3.0 sphinx-rtd-theme-0.2.4
 ```
 
-The above output is an example of already cached modules being installed. These packages could also be outdated so please remember it's just an example.
+The output above is an example of already cached modules being installed. These packages could also be outdated so please remember it's just an example.
 
 You are now ready to start running and testing `faradayio` with a virtual environment using Python 3!
 
