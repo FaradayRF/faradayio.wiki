@@ -1,24 +1,3 @@
 # Overview
-FaradayIO - Software is Python 3 module that enables a Faraday open source amateur radio hardware device to interact with computer applications using standard interfaces. These interfaces include:
-* TCP/IP
-  * Enabled using a TUN network adapter
-* UART
-  * SLIP protocol
-* Datalink/MAC
-  * Datalink and MAC layer(s) are handled by the firmware on the Faraday device but are configured using this Python interface.
-
-The project must follow good practices set out as described in: https://jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/
-
-The primary focuses are:
-* Clean single project structure
-* Self-Documentating code when possible
-* Automated testing (unit testing) and syntax verfication
-* Python installable module
-* Use of virtual environments
-
-# Project Organization
-
-## Structure
-
-## Unit Testing Information
+FaradayIO is a python 3 module that provides TUN/TAP access to a serial port with the SLIP protocol. This is technically radio agnostic but we originally designed it for the [Faraday](https://www.faradayrf.com/faraday) radio. An included command line program `TODO` uses this library to setup a network adapter at (default) `10.0.0.1` which provides a tunnel for all traffic destined to/from the `10.0.0.0/24` network (`10.0.0.0` through `10.0.0.255`). Once running, any network traffic (IP) sent to an accessible address will be sent over the Faraday serial port and likely, over the radio.
 
