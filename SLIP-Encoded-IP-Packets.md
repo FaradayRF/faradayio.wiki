@@ -65,14 +65,13 @@ Now we should show an example packet that includes an escape value `xDB` in SLIP
 ###[ Raw ]###
         load      = b'This string has \xdb which should escape in SLIP'
 ```
-
 ## Hex
 ```
-4500004900010000401166a10a0000010a000002270e270f0035aade5468697320737472696e672068617320db2077686963682073686f756c642065736361706520696e20534c4950
+E\x00\x00I\x00\x01\x00\x00@\x11f\xa1\n\x00\x00\x01\n\x00\x00\x02'\x0e'\x0f\x005\xaa\xdeThis string has \xdb which should escape in SLIP
 ```
 ## Raw Hex
 ```
-E\x00\x00I\x00\x01\x00\x00@\x11f\xa1\n\x00\x00\x01\n\x00\x00\x02'\x0e'\x0f\x005\xaa\xdeThis string has \xdb which should escape in SLIP
+4500004900010000401166a10a0000010a000002270e270f0035aade5468697320737472696e672068617320db2077686963682073686f756c642065736361706520696e20534c4950
 ```
 ## SLIP Encoded Hex
 ```
