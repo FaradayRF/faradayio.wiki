@@ -1,0 +1,1 @@
+`faradayio` sends [SLIP](https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol) encoded data over the serial port. The data sent will be exclusively IP packets. This page documents some examples to better define the interface for any serial device that wishes to use `faradayio`
